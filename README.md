@@ -14,6 +14,8 @@ Each lesson folder has:
 | 02 | [How Python Runs Your Code](lesson-02-how-python-runs/) | 3 + 6 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-02-how-python-runs/lesson.ipynb) |
 | 03 | [Install Python and Run Your First Program](lesson-03-install-and-first-program/) | 3 + 6 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-03-install-and-first-program/lesson.ipynb) |
 | 04 | [print() and Comments](lesson-04-print-and-comments/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-04-print-and-comments/lesson.ipynb) |
+| 05 | [Values and Types: int, float, str, bool](lesson-05-values-and-types/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-05-values-and-types/lesson.ipynb) |
+| 06 | [Variables Are Name Tags, Not Boxes](lesson-06-variables/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-06-variables/lesson.ipynb) |
 
 **On your computer:** install Python (lesson 3), download a file, then run `python lesson.py` (Mac: `python3 lesson.py`).
 
