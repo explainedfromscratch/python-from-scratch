@@ -38,6 +38,8 @@ Each lesson folder has:
 | 26 | [and, or, not](lesson-26-and-or-not/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-26-and-or-not/lesson.ipynb) |
 | 27 | [Truthy and Falsy Values](lesson-27-truthy-falsy/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-27-truthy-falsy/lesson.ipynb) |
 | 28 | [match-case](lesson-28-match-case/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-28-match-case/lesson.ipynb) |
+| 29 | [while Loops](lesson-29-while-loops/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-29-while-loops/lesson.ipynb) |
+| 30 | [for Loops](lesson-30-for-loops/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-30-for-loops/lesson.ipynb) |
 
 **On your computer:** install Python (lesson 3), download a file, then run `python lesson.py` (Mac: `python3 lesson.py`).
 
