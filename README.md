@@ -28,6 +28,8 @@ Each lesson folder has:
 | 16 | [What a String Really Is](lesson-16-what-a-string-is/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-16-what-a-string-is/lesson.ipynb) |
 | 17 | [String Indexing](lesson-17-string-indexing/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-17-string-indexing/lesson.ipynb) |
 | 18 | [String Slicing](lesson-18-string-slicing/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-18-string-slicing/lesson.ipynb) |
+| 19 | [Strings Can't Be Changed](lesson-19-strings-cant-change/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-19-strings-cant-change/lesson.ipynb) |
+| 20 | [Essential String Methods](lesson-20-string-methods/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-20-string-methods/lesson.ipynb) |
 
 **On your computer:** install Python (lesson 3), download a file, then run `python lesson.py` (Mac: `python3 lesson.py`).
 
