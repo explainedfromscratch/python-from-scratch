@@ -24,6 +24,8 @@ Each lesson folder has:
 | 12 | [Operator Precedence](lesson-12-operator-precedence/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-12-operator-precedence/lesson.ipynb) |
 | 13 | [Augmented Assignment (+=, -=, *=)](lesson-13-augmented-assignment/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-13-augmented-assignment/lesson.ipynb) |
 | 14 | [Why 0.1 + 0.2 Isn't 0.3](lesson-14-floating-point/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-14-floating-point/lesson.ipynb) |
+| 15 | [Converting Types (int, float, str)](lesson-15-converting-types/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-15-converting-types/lesson.ipynb) |
+| 16 | [What a String Really Is](lesson-16-what-a-string-is/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-16-what-a-string-is/lesson.ipynb) |
 
 **On your computer:** install Python (lesson 3), download a file, then run `python lesson.py` (Mac: `python3 lesson.py`).
 
