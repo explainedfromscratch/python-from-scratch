@@ -32,6 +32,8 @@ Each lesson folder has:
 | 20 | [Essential String Methods](lesson-20-string-methods/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-20-string-methods/lesson.ipynb) |
 | 21 | [f-strings](lesson-21-f-strings/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-21-f-strings/lesson.ipynb) |
 | 22 | [input(): Getting Data From the User](lesson-22-input/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-22-input/lesson.ipynb) |
+| 23 | [Booleans and Comparisons](lesson-23-booleans-comparisons/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-23-booleans-comparisons/lesson.ipynb) |
+| 24 | [if and else](lesson-24-if-else/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-24-if-else/lesson.ipynb) |
 
 **On your computer:** install Python (lesson 3), download a file, then run `python lesson.py` (Mac: `python3 lesson.py`).
 
