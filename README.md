@@ -34,6 +34,10 @@ Each lesson folder has:
 | 22 | [input(): Getting Data From the User](lesson-22-input/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-22-input/lesson.ipynb) |
 | 23 | [Booleans and Comparisons](lesson-23-booleans-comparisons/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-23-booleans-comparisons/lesson.ipynb) |
 | 24 | [if and else](lesson-24-if-else/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-24-if-else/lesson.ipynb) |
+| 25 | [elif Chains (and the One-Line if)](lesson-25-elif-chains/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-25-elif-chains/lesson.ipynb) |
+| 26 | [and, or, not](lesson-26-and-or-not/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-26-and-or-not/lesson.ipynb) |
+| 27 | [Truthy and Falsy Values](lesson-27-truthy-falsy/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-27-truthy-falsy/lesson.ipynb) |
+| 28 | [match-case](lesson-28-match-case/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-28-match-case/lesson.ipynb) |
 
 **On your computer:** install Python (lesson 3), download a file, then run `python lesson.py` (Mac: `python3 lesson.py`).
 
