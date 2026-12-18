@@ -22,6 +22,8 @@ Each lesson folder has:
 | 10 | [Arithmetic Operators (+ - * / **)](lesson-10-arithmetic-operators/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-10-arithmetic-operators/lesson.ipynb) |
 | 11 | [Floor Division and Modulo (// and %)](lesson-11-floor-division-modulo/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-11-floor-division-modulo/lesson.ipynb) |
 | 12 | [Operator Precedence](lesson-12-operator-precedence/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-12-operator-precedence/lesson.ipynb) |
+| 13 | [Augmented Assignment (+=, -=, *=)](lesson-13-augmented-assignment/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-13-augmented-assignment/lesson.ipynb) |
+| 14 | [Why 0.1 + 0.2 Isn't 0.3](lesson-14-floating-point/) | 4 + 8 | [Open](https://colab.research.google.com/github/explainedfromscratch/python-from-scratch/blob/main/lesson-14-floating-point/lesson.ipynb) |
 
 **On your computer:** install Python (lesson 3), download a file, then run `python lesson.py` (Mac: `python3 lesson.py`).
 
